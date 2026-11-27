@@ -103,5 +103,14 @@
   </footer>
 
   <script src="script.js" defer></script>
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/56d5ce05-a36d-4394-9502-b5b02f601968/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "56d5ce05-a36d-4394-9502-b5b02f601968" })
+    )
+</script>
 </body>
 </html>
